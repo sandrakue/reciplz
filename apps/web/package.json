@@ -1,0 +1,15 @@
+{
+  "name": "@reciplz/web",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Reciplz Next.js frontend",
+  "scripts": {
+    "dev": "echo 'Web dev server - configure in task-03'",
+    "build": "echo 'Web build - configure in task-03'",
+    "lint": "echo 'Web lint - configure in task-03'",
+    "test": "echo 'Web test - configure in task-03'"
+  },
+  "dependencies": {
+    "@reciplz/shared": "workspace:*"
+  }
+}
