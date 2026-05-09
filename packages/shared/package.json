@@ -7,8 +7,8 @@
   "types": "./src/index.ts",
   "scripts": {
     "build": "tsc",
-    "lint": "echo 'Shared lint - configure in task-04'",
-    "test": "echo 'Shared test - configure in task-04'"
+    "lint": "tsc --noEmit",
+    "test": "echo 'No tests yet'"
   },
   "dependencies": {
     "zod": "^3"
