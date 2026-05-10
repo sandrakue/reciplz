@@ -1,0 +1,13 @@
+# Copy to docker-compose.override.yml for local customization.
+# This file is gitignored (docker-compose.override.yml).
+services:
+  postgres:
+    ports:
+      - "5432:5432"
+    # Uncomment to change credentials:
+    # environment:
+    #   POSTGRES_PASSWORD: my_custom_password
+
+  redis:
+    ports:
+      - "6379:6379"
